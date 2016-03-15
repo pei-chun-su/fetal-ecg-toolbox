@@ -1,0 +1,53 @@
+# === Excluded: large databases & signal data (PhysioNet QT / fetal ECG) ===
+ecgtwave/qtdata/
+ecgtwave/qtdata2/
+database/
+
+# WFDB signal & annotation data
+*.dat
+*.hea
+*.hea-
+*.atr
+*.man
+*.pu
+*.pu0
+*.pu1
+*.qt1
+*.qt2
+*.q1c
+*.q2c
+*.allq1c
+*.allq2c
+*.Tendq1c
+*.Tendq2c
+*.xws
+*.fqrs
+*.ecg
+*.entry1
+*.dep
+*.txt
+*.mat
+
+# Compiled binaries / libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.jar
+*.mexw64
+*.mexa64
+mcode/nativelibs/*/bin/
+
+# Images / docs / archives
+*.png
+*.fig
+*.pdf
+*.zip
+*.html
+*.shtml
+
+# Editor backups
+*.m~
+*.asv
+*.swp
+*~
